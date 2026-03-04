@@ -4,8 +4,8 @@
   <a href="https://github.com/RaphllA">
     <img src="https://komarev.com/ghpvc/?username=RaphllA&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   </a>
-  <a href="https://gitroll.io/profile/RaphllA">
-    <img src="https://img.shields.io/badge/GitRoll-Activate%20Profile-f59e0b?style=flat" alt="GitRoll status" />
+  <a href="https://gitroll.io/profile/uxz4mCQ9EXcPDOuFDWBuUH9QAzO13" target="_blank">
+    <img src="https://gitroll.io/api/badges/profiles/v1/uxz4mCQ9EXcPDOuFDWBuUH9QAzO13?theme=light" alt="GitRoll Profile Badge" />
   </a>
 </p>
 
@@ -38,13 +38,7 @@
 </p>
 
 ## GitRoll
-GitRoll profile page: <https://gitroll.io/profile/RaphllA>
-
-If your GitRoll profile is active, add this badge (replace `uYOUR_GITROLL_ID`):
-
-```markdown
-[![GitRoll Profile Badge](https://gitroll.io/api/badges/profiles/v1/uYOUR_GITROLL_ID?theme=light)](https://gitroll.io/profile/uYOUR_GITROLL_ID)
-```
+GitRoll profile page: <https://gitroll.io/profile/uxz4mCQ9EXcPDOuFDWBuUH9QAzO13>
 
 ---
 Open to collaboration on practical AI + automation projects.
